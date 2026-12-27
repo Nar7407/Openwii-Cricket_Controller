@@ -1,0 +1,6 @@
+{
+  "name": "OpenWii Cricket",
+  "description": "Ultra-low-latency 250 Hz Wi-Fi UDP motion bat controller with hardware-fused IMU streaming, auto-discovery, QR pairing, and CRK3 haptic feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
